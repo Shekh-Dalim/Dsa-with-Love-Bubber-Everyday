@@ -82,7 +82,7 @@ Q3: Solid right angle traingle Pattern
 
 /*  ################################################################## 
 
-Q3: Solid Rombus Pattern
+Q4: Solid Rombus Pattern
 
           * * * * *
         * * * * *
@@ -92,6 +92,29 @@ Q3: Solid Rombus Pattern
 
 */
 
+class Pattern{
+    public static void main(String args[]){
+        int n = 5;
+
+        for(int r = 1; r <= 5; r ++){
+
+            // For space
+            for(int s = 1; s <= n-r; s++){
+                System.out.print(" ");
+            }
+
+            // for star
+            for(int i = 1; i<= n; i++){
+                System.out.print(" *");
+            }
+
+            
+            System.out.println();
+
+        }
+
+    }
+}
 
 
 
